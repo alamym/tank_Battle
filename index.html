@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>經典坦克大戰</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        <div id="ui">
+            <h1>坦克大戰</h1>
+            <p>使用 WASD 或 方向鍵 移動</p>
+            <p>按 空白鍵 發射</p>
+            <div id="stats">
+                <p>得分: <span id="score">0</span></p>
+                <p>生命: <span id="lives">3</span></p>
+            </div>
+            <button id="start-btn">開始遊戲</button>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
